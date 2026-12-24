@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APBA Conference Registration</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;700&family=Raleway:wght@400&display=swap" rel="stylesheet">
+<style>
+body{font-family:Montserrat,Arial,sans-serif;min-height:100vh;min-height:100svh;color:#fff;text-align:center;background:linear-gradient(#000a,#000a),url(register-bg.jpg) center/cover fixed #24231f}
+.visit{color:#fff;text-decoration:none;display:inline-flex;gap:1rem;align-items:center;padding:1.75rem}
+.logo{width:min(250px,65vw);height:auto;margin:5vh auto 2rem;display:block;font-family:"Playfair Display",Georgia,serif}
+h1{font-family:Raleway,Arial,sans-serif;font-weight:400;font-size:clamp(2.2rem,5.2vw,4.2rem)}
+.cta{background:#449068;color:#fff;border:0;border-radius:0;padding:.85rem 1.5rem;text-transform:uppercase}
+.cta:hover,.cta:focus-visible{background:#357554;color:#fff}
+.modal{text-align:left;color:#6c6c7d}
+.modal-header{background:#009668;color:#fff;padding:1.5rem}
+.intro{background:#f6ffec}
+.req{color:#e00}
+.go{background:#009668;color:#fff;border-radius:0}
+.go:hover{background:#007a53;color:#fff}
+.plant{object-fit:contain;object-position:left bottom;position:fixed;left:0;bottom:0;height:100vh;width:min(36vw,460px);z-index:-1;filter:brightness(.8);pointer-events:none}
+@media(max-width:767px){.plant{width:55vw;height:55vh;opacity:.55}}
+</style>
+</head>
+<body>
+<img class="plant" src="plant.png" alt="" onerror="this.nextElementSibling.style.display='block';this.remove()">
+<svg class="plant" style="display:none" viewBox="0 0 460 900" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><path d="M118 900C132 700 138 560 150 400L178 400C182 560 188 720 208 900Z" fill="#4c5a2c"/><path d="M140 900C150 720 150 600 164 430M184 900C172 730 172 610 166 500" stroke="#2f3b1c" stroke-width="7" fill="none"/><path d="M150 480L145 468L139 456L134 444L128 432L126 420L128 405L129 391L130 378L129 365L128 352L127 341L125 329L101 330L120 308L117 298L114 288L110 279L106 270L102 261L97 254L92 246L86 239L81 232L75 226L69 221L62 215L36 226L49 206L42 202L35 199L29 196L22 193L15 191L8 190L1 189L-6 188L-12 188L-18 188L-24 189L-30 190L-30 190L-29 195L-27 201L-26 207L-26 212L-25 218L-24 224L-23 229L-10 224L-22 241L-20 247L-19 253L-18 260L-16 266L-14 272L-12 278L-10 285L-7 291L-4 298L-1 305L3 311L33 303L12 325L17 332L23 339L29 347L35 354L42 361L50 369L58 376L67 384L76 391L86 399L96 407L108 415L121 422L128 432L134 444L139 456L145 468L150 480Z" fill="#1f4d2b"/><path d="M103 378L115 345M103 378L68 368M88 349L110 310M88 349L43 345M73 322L100 279M73 322L23 323M59 298L88 252M59 298L6 301M46 275L73 229M46 275L-8 281M32 256L56 210M32 256L-18 262M20 238L37 195M20 238L-27 243M8 223L16 184M8 223L-33 226M-4 210L-5 177M-4 210L-38 210M-16 200L-25 174M-16 200L-43 195" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M150 480L145 468L139 456L134 444L128 432L123 421L118 410L113 399L108 388L103 378L98 368L93 358L88 349L83 340L78 331L73 322L68 314L64 305L59 298L55 290L50 282L46 275L41 269L37 262L32 256L28 250L24 244L20 238L16 233L12 228L8 223L4 219L-0 214L-4 210L-8 207L-12 203L-16 200L-19 197L-23 195L-26 192L-30 190" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M160 470L159 454L159 438L158 423L157 408L160 393L170 377L177 362L184 347L189 332L194 318L197 303L200 289L171 279L204 261L205 248L205 235L204 222L203 209L201 197L198 184L195 173L191 161L187 150L182 140L177 130L171 120L135 121L158 101L151 93L144 85L136 77L128 70L120 63L111 57L103 51L94 46L86 41L77 37L69 33L60 30L60 30L60 39L60 48L60 57L60 66L60 75L59 84L58 93L77 93L57 111L56 120L56 130L56 139L56 148L56 157L56 167L56 176L57 186L58 196L60 205L62 216L102 218L67 236L70 247L74 257L78 268L82 280L88 291L93 303L99 315L106 327L114 340L122 353L131 366L141 380L153 393L157 408L158 423L159 438L159 454L160 470Z" fill="#2c6a37"/><path d="M151 336L182 309M151 336L116 316M147 296L191 266M147 296L97 278M141 258L193 225M141 258L81 244M135 222L190 187M135 222L70 211M127 189L181 151M127 189L62 180M119 158L168 119M119 158L57 151M110 129L150 90M110 129L54 123M100 102L129 65M100 102L53 96M89 78L106 43M89 78L51 70M77 56L80 26M77 56L50 44" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M160 470L159 454L159 438L158 423L157 408L156 393L155 378L154 364L153 350L151 336L150 322L148 309L147 296L145 283L143 271L141 258L139 246L137 234L135 222L132 211L130 200L127 189L125 178L122 168L119 158L116 148L113 138L110 129L107 120L103 111L100 102L96 94L93 86L89 78L85 70L81 63L77 56L73 49L69 43L64 36L60 30" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M170 430L175 413L179 397L184 381L189 366L198 352L215 342L229 331L242 322L254 312L266 303L277 294L287 286L265 261L304 271L312 263L320 257L327 250L333 244L338 237L344 231L348 225L353 220L357 214L360 208L364 202L367 196L352 160L374 184L378 177L382 171L386 164L391 158L396 151L402 144L408 138L415 132L423 126L431 120L440 115L450 110L450 110L441 104L431 98L421 92L411 87L400 83L389 80L377 77L372 98L353 74L341 74L328 75L316 77L303 80L291 84L279 89L268 95L256 102L246 110L236 119L226 129L251 166L210 150L203 162L196 175L191 188L186 202L182 216L179 231L178 246L177 262L177 278L178 295L180 313L184 330L190 349L189 366L184 381L179 397L175 413L170 430Z" fill="#357a3d"/><path d="M216 295L259 288M216 295L191 258M233 258L291 261M233 258L197 213M252 226L318 239M252 226L211 172M271 197L340 219M271 197L232 137M292 172L358 202M292 172L259 108M314 152L373 186M314 152L292 87M337 135L387 171M337 135L328 74M361 122L401 156M361 122L365 71M387 114L418 141M387 114L402 76M413 110L439 127M413 110L435 88" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M170 430L175 413L179 397L184 381L189 366L194 351L199 336L205 322L210 308L216 295L221 282L227 270L233 258L239 247L245 236L252 226L258 216L265 206L271 197L278 188L285 180L292 172L299 165L307 158L314 152L322 146L329 140L337 135L345 130L353 126L361 122L370 119L378 116L387 114L395 112L404 111L413 110L422 109L431 109L441 109L450 110" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M165 490L172 479L179 468L185 457L192 447L201 439L216 436L229 432L241 428L251 425L262 421L271 418L280 415L269 391L296 409L303 407L309 404L315 402L320 400L325 398L329 395L333 393L337 390L341 388L344 385L348 382L351 379L352 348L359 373L363 370L367 367L372 363L378 360L384 358L391 355L398 353L405 352L413 350L422 350L431 350L440 350L440 350L435 342L430 334L425 326L419 319L412 312L406 305L398 299L387 312L382 288L373 283L364 280L354 277L344 274L334 273L324 273L313 273L303 275L293 277L283 281L273 285L281 319L255 296L246 302L239 310L231 318L225 327L218 336L213 347L208 357L204 369L201 381L198 393L196 407L195 420L196 436L192 447L185 457L179 468L172 479L165 490Z" fill="#285f33"/><path d="M226 403L264 404M226 403L219 365M246 381L293 394M246 381L234 334M267 362L317 387M267 362L254 308M288 348L337 381M288 348L279 289M308 337L352 376M308 337L308 277M329 329L365 372M329 329L338 274M350 325L378 368M350 325L369 278M370 325L392 363M370 325L397 290M391 328L408 360M391 328L421 308M412 335L428 359M412 335L440 330" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M165 490L172 479L179 468L185 457L192 447L199 438L206 428L212 419L219 411L226 403L233 395L240 388L246 381L253 374L260 368L267 362L274 357L281 352L288 348L294 344L301 340L308 337L315 334L322 331L329 329L336 328L343 326L350 325L356 325L363 325L370 325L377 326L384 327L391 328L398 330L405 332L412 335L419 338L426 342L433 346L440 350" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M155 540L151 533L146 525L142 519L138 512L136 504L138 493L139 483L139 474L138 464L137 456L135 448L133 440L113 449L127 425L123 419L118 413L113 407L108 402L102 398L96 394L90 390L83 387L77 385L70 383L62 382L55 382L43 405L41 383L34 385L28 387L21 390L15 393L9 396L4 400L-1 405L-5 409L-10 414L-13 419L-17 425L-20 430L-20 430L-14 432L-9 434L-3 436L1 438L6 441L10 444L13 447L16 435L19 454L22 457L24 460L26 463L28 466L29 468L31 471L33 473L35 476L37 478L39 480L41 481L60 460L47 485L50 487L54 488L58 490L63 491L68 493L74 494L80 496L87 498L94 500L102 502L111 504L121 506L132 507L138 512L142 519L146 525L151 533L155 540Z" fill="#3d8443"/><path d="M116 482L121 448M116 482L82 479M104 467L113 425M104 467L61 474M91 454L101 407M91 454L45 469M77 443L85 393M77 443L31 466M64 435L66 384M64 435L21 462M51 428L45 380M51 428L13 459M38 424L24 382M38 424L6 455M25 422L3 389M25 422L-2 450M11 422L-14 401M11 422L-11 446M-2 424L-28 417M-2 424L-22 442" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M155 540L151 533L146 525L142 519L138 512L134 505L129 499L125 493L121 488L116 482L112 477L108 472L104 467L99 463L95 458L91 454L86 450L82 447L77 443L73 440L69 438L64 435L60 432L56 430L51 428L47 427L42 425L38 424L34 423L29 422L25 422L20 422L16 422L11 422L7 422L2 423L-2 424L-7 425L-11 426L-16 428L-20 430" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M170 400L171 389L172 378L173 367L175 356L179 346L189 337L198 327L206 317L213 308L220 298L226 289L231 280L211 265L241 261L246 251L250 242L253 233L256 223L259 214L261 204L263 194L265 185L267 175L268 165L269 155L269 146L245 128L270 125L271 115L271 105L271 95L271 85L270 74L270 64L270 53L270 43L270 32L270 21L270 11L270 0L270 -0L262 7L255 15L247 22L239 30L232 38L224 46L217 54L227 69L203 71L197 80L191 89L184 98L179 107L173 116L168 126L163 136L159 145L155 155L152 166L149 176L177 194L144 197L143 208L142 219L141 230L141 241L142 252L143 264L145 275L148 287L151 298L155 310L160 321L165 333L173 345L175 356L173 367L172 378L171 389L170 400Z" fill="#438c46"/><path d="M182 303L213 284M182 303L158 275M187 272L230 255M187 272L153 241M193 241L244 227M193 241L152 208M200 210L255 198M200 210L156 175M208 180L263 169M208 180L164 144M216 150L268 140M216 150L176 114M224 121L272 111M224 121L191 86M234 92L274 81M234 92L209 59M244 64L276 50M244 64L229 33M255 36L277 20M255 36L250 9" stroke="#000" stroke-opacity=".16" stroke-width="2" fill="none"/><path d="M170 400L171 389L172 378L173 367L175 356L176 346L177 335L179 324L180 314L182 303L184 292L186 282L187 272L189 261L191 251L193 241L196 230L198 220L200 210L203 200L205 190L208 180L210 170L213 160L216 150L218 141L221 131L224 121L227 112L231 102L234 92L237 83L240 74L244 64L247 55L251 46L255 36L258 27L262 18L266 9L270 0" stroke="#9dbb5c" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+<a class="visit" href="apba-2027-abuja.html"><span aria-hidden="true" class="fs-3">&#8962;</span> Visit website</a>
+
+<main class="container pb-5">
+  <svg class="logo" viewBox="0 0 250 180" role="img" aria-label="APBA, African Plant Breeders Association">
+    <svg x="80" y="0" width="168" height="176" viewBox="-.01 -.01 1.02 1.02" preserveAspectRatio="none"><path d="M0.227,0.453L0.175,0.449L0.144,0.459L0.067,0.414L0.056,0.383L0.031,0.361L0.019,0.365L0.030,0.360L0.029,0.356L0.023,0.361L0.012,0.347L0.014,0.329L0.000,0.314L0.014,0.300L0.021,0.275L0.015,0.250L0.019,0.238L0.006,0.229L0.024,0.187L0.038,0.175L0.045,0.155L0.058,0.147L0.067,0.131L0.089,0.124L0.111,0.105L0.112,0.083L0.120,0.066L0.154,0.047L0.168,0.022L0.177,0.019L0.189,0.030L0.212,0.027L0.227,0.031L0.273,0.011L0.310,0.006L0.332,0.010L0.349,0.004L0.370,0.007L0.396,0.000L0.406,0.008L0.415,0.004L0.418,0.008L0.409,0.018L0.418,0.031L0.402,0.046L0.405,0.050L0.414,0.048L0.420,0.057L0.433,0.062L0.475,0.068L0.483,0.082L0.530,0.097L0.545,0.089L0.545,0.071L0.568,0.061L0.616,0.074L0.621,0.080L0.676,0.090L0.705,0.079L0.727,0.087L0.750,0.083L0.762,0.110L0.752,0.135L0.737,0.126L0.729,0.113L0.729,0.117L0.774,0.186L0.773,0.200L0.789,0.212L0.799,0.257L0.815,0.267L0.828,0.301L0.836,0.294L0.841,0.302L0.835,0.304L0.836,0.307L0.852,0.314L0.880,0.339L0.885,0.349L0.878,0.356L0.898,0.372L0.969,0.359L0.990,0.350L0.998,0.354L1.000,0.375L0.993,0.376L0.992,0.388L0.951,0.456L0.838,0.556L0.824,0.583L0.818,0.601L0.819,0.604L0.829,0.614L0.825,0.623L0.834,0.623L0.825,0.634L0.832,0.655L0.844,0.665L0.848,0.722L0.833,0.746L0.795,0.764L0.760,0.793L0.771,0.826L0.769,0.853L0.731,0.873L0.733,0.889L0.725,0.912L0.690,0.952L0.659,0.976L0.626,0.990L0.582,0.989L0.545,1.000L0.519,0.991L0.512,0.971L0.519,0.966L0.517,0.957L0.470,0.882L0.463,0.828L0.424,0.767L0.424,0.736L0.435,0.703L0.452,0.685L0.454,0.670L0.442,0.643L0.447,0.634L0.428,0.588L0.393,0.551L0.380,0.526L0.388,0.522L0.397,0.473L0.377,0.455L0.341,0.459L0.324,0.436L0.315,0.431L0.275,0.434L0.227,0.453Z" fill="none" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <g fill="#fff" text-anchor="middle"><text x="95" y="112" font-size="42" font-weight="700">APBA</text><rect y="121" width="190" height="6"/><text x="95" y="146" font-size="21">African Plant</text><text x="95" y="170" font-size="21">Breeders Association</text></g>
+  </svg>
+  <h1 class="mb-5">APBA Conference Registration</h1>
+  <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+    <button class="btn cta" data-bs-toggle="modal" data-bs-target="#register">&#10515;&ensp;Register for conference</button>
+    <button class="btn cta" data-bs-toggle="modal" data-bs-target="#abstract-modal">&#165;&ensp;Submit an abstract</button>
+  </div>
+</main>
+
+<div class="modal fade" id="register" tabindex="-1" aria-labelledby="heading" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable modal-fullscreen-md-down">
+    <form class="modal-content" id="form">
+      <div class="modal-header">
+        <h2 class="modal-title h3" id="heading">Conference Registration</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-3 p-md-4">
+        <p><strong class="text-danger">NOTE:</strong> All fields marked ( <b class="req">*</b> ) are required.</p>
+        <div class="intro row g-4 m-0 pb-4">
+          <div class="col-md-6"><label class="form-label" for="membership_id">APBA Membership ID</label><input class="form-control" type="text" id="membership_id" name="membership_id"></div>
+          <div class="col-md-6"><label class="form-label" for="registration_type">Type of Registration <b class="req">*</b></label><select class="form-select" id="registration_type" name="registration_type" required><option value="">Please select</option><option>APBA member</option><option>Non-member</option><option>Student</option></select></div>
+        </div>
+        <div class="row g-4 px-md-4 py-4">
+          <div class="col-md-4"><label class="form-label" for="title">Title <b class="req">*</b></label><input class="form-control" type="text" id="title" name="title" required></div>
+          <div class="col-md-4"><label class="form-label" for="first_name">First Name <b class="req">*</b></label><input class="form-control" type="text" id="first_name" name="first_name" autocomplete="given-name" required></div>
+          <div class="col-md-4"><label class="form-label" for="last_name">Last Name <b class="req">*</b></label><input class="form-control" type="text" id="last_name" name="last_name" autocomplete="family-name" required></div>
+          <div class="col-md-4"><label class="form-label" for="gender">Gender <b class="req">*</b></label><select class="form-select" id="gender" name="gender" required><option value="">Please select</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select></div>
+          <div class="w-100 m-0"></div>
+          <div class="col-md-6"><label class="form-label" for="country">Country <b class="req">*</b></label><input class="form-control" type="text" id="country" name="country" required></div>
+          <div class="col-md-6"><label class="form-label" for="city">City <b class="req">*</b></label><input class="form-control" type="text" id="city" name="city" required></div>
+          <div class="col-md-6"><label class="form-label" for="email">Email <b class="req">*</b></label><input class="form-control" type="email" id="email" name="email" required></div>
+          <div class="col-md-6"><label class="form-label" for="phone">Phone Number (including country code) <b class="req">*</b></label><input class="form-control" type="tel" id="phone" name="phone" required></div>
+          <div class="col-md-6"><label class="form-label" for="postal_address">Postal Address <b class="req">*</b></label><textarea class="form-control" id="postal_address" name="postal_address" rows="2" required></textarea></div>
+          <div class="col-md-6"><label class="form-label" for="postal_code">Postal Code</label><input class="form-control" type="text" id="postal_code" name="postal_code"></div>
+          <div class="col-md-4"><label class="form-label" for="institution">Institution <b class="req">*</b></label><input class="form-control" type="text" id="institution" name="institution" required></div>
+          <div class="col-md-4"><label class="form-label" for="department">Department</label><input class="form-control" type="text" id="department" name="department"></div>
+          <div class="col-md-4"><label class="form-label" for="position">Position <b class="req">*</b></label><input class="form-control" type="text" id="position" name="position" required></div>
+          <div class="col-md-6"><label class="form-label" for="gala_dinner">Will you be joining the Gala Dinner? <b class="req">*</b></label><select class="form-select" id="gala_dinner" name="gala_dinner" required><option value="">Please select</option><option>Yes</option><option>No</option></select></div>
+          <div class="col-md-6"><label class="form-label" for="abstract">Are you submitting an abstract? <b class="req">*</b></label><select class="form-select" id="abstract" name="abstract" required><option value="">Please select</option><option>Yes</option><option>No</option></select></div>
+        </div>
+        <div class="alert alert-warning d-none status" role="status"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+        <button class="btn go px-4">Proceed</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal fade" id="abstract-modal" tabindex="-1" aria-labelledby="abstract-heading" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable modal-fullscreen-md-down">
+    <form class="modal-content" id="abstract-form">
+      <div class="modal-header">
+        <h2 class="modal-title h3" id="abstract-heading">Abstract Submission</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-3 p-md-4">
+        <p><strong class="text-danger">NOTE:</strong> All fields marked ( <b class="req">*</b> ) are required.</p>
+        <div class="row g-4 px-md-4 py-4">
+          <div class="col-md-6"><label class="form-label" for="payment_reference">Conference Payment Reference <b class="req">*</b></label><input class="form-control" id="payment_reference" name="payment_reference" required></div>
+          <div class="col-md-6"><label class="form-label" for="theme">Thematic Areas <b class="req">*</b></label><select class="form-select" id="theme" name="theme" required><option value="">Please Select</option><option>Genetic innovation</option><option>Climate resilience</option><option>Food and nutrition</option><option>Opportunity crops</option><option>Seed systems</option><option>The next generation of breeders</option></select></div>
+          <div class="col-md-6"><label class="form-label" for="abstract_title">Title of your Abstract <b class="req">*</b></label><input class="form-control" id="abstract_title" name="abstract_title" required></div>
+          <div class="col-12"><label class="form-label" for="authors">Authors and Institutional addresses</label><textarea class="form-control" id="authors" name="authors" rows="8"></textarea></div>
+          <div class="col-12"><label class="form-label" for="abstract_text">Your Abstract Here (Max 300 words) <b class="req">*</b></label><textarea class="form-control" id="abstract_text" name="abstract_text" rows="8" required></textarea><div class="form-text" id="count">0 / 300 words</div></div>
+        </div>
+        <div class="alert alert-warning d-none status" role="status"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+        <button class="btn go px-4">Proceed</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// e.g. https://your-domain.com/api/registrations and .../api/abstracts
+const ENDPOINTS = {'form': '', 'abstract-form': ''};
+
+const text = document.getElementById('abstract_text');
+text.addEventListener('input', () => {
+  const words = text.value.trim().split(/\s+/).filter(Boolean).length;
+  document.getElementById('count').textContent = `${words} / 300 words`;
+  text.setCustomValidity(words > 300 ? 'Please shorten your abstract to 300 words.' : '');
+  text.classList.toggle('is-invalid', words > 300);
+});
+
+document.querySelectorAll('.modal form').forEach(form => {
+  const status = form.querySelector('.status'), button = form.querySelector('.go');
+  const say = message => { status.textContent = message; status.classList.remove('d-none'); status.scrollIntoView({block: 'nearest'}); };
+  form.closest('.modal').addEventListener('show.bs.modal', () => status.classList.add('d-none'));
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const url = ENDPOINTS[form.id];
+    if (!url) return say('Online submission is not open yet. Your details have not been sent.');
+    button.disabled = true;
+    try {
+      const res = await fetch(url, {method: 'POST', body: new FormData(form), headers: {Accept: 'application/json'}});
+      if (!res.ok) throw new Error();
+      form.reset();
+      say('Submission received.');
+    } catch { say('We could not send your submission. Please try again.'); }
+    button.disabled = false;
+  });
+});
+</script>
+</body>
+</html>
